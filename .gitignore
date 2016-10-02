@@ -1,0 +1,5 @@
+# exclude *.swp files created by vim
+**/*.swp
+
+# exclude folders
+node_modules/
