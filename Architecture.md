@@ -10,8 +10,9 @@
 * should accept an object of properties and methods for a new class
 * should be able to accept a parent class. Methods should be shared between all instances, while the properties should be copied to the storage of default properties
 * the native `instanceof` should return `true` when an instance is testing against a new or any parent class
-* should be able to accept a set of objects, functions and classes in order to encapsulate all theirs properties and methods into a new class
-* all defined properties (from a parent class, from encapsulated objects and from an object of new properties) should not be shared
+* should be able to accept a set of objects, functions and classes in order to encapsulate all theirs properties and methods into a new class. The precedence is increasing in ascending order, i.e. the first defined item has the lowest precedence and the last defined item has the highest precedence. But the first item has higher precedence than a parent class
+* properties and methods defined for a new class have highest precedence than a parent class and any item that is going to be encapsulated
+* all defined properties (from a parent class, from encapsulated objects and from an object of new properties) should not be shared between instances
 
 #### Example
 
